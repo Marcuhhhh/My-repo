@@ -1,11 +1,11 @@
 <div align="center">
 
 ```
- __   ______  _   _ _____     _   _    _    __  __ _____
- \ \ / / __ \| | | |  __ \   | \ | |  / \  |  \/  | ____|
-  \ V / |  | | | | | |__) |  |  \| | / _ \ | |\/| |  _|
-   | || |__| | |_| |  _  /   | |\  |/ ___ \| |  | | |___
-   |_| \____/ \___/|_| \_\   |_| \_/_/   \_\_|  |_|_____|
+ __  __    _    ____   ____ _   _ _   _ _   _ _   _ _   _ _   _ 
+|  \/  |  / \  |  _ \ / ___| | | | | | | | | | | | | | | | | | |
+| |\/| | / _ \ | |_) | |   | |_| | |_| | |_| | |_| | |_| | |_| |
+| |  | |/ ___ \|  _ <| |___|  _  |  _  |  _  |  _  |  _  |  _  |
+|_|  |_/_/   \_\_| \_\\____|_| |_|_| |_|_| |_|_| |_|_| |_|_| |_|
 ```
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Developer;Programador e gamer (:;Building+YOUR_PROJECT" alt="Typing SVG"/>
@@ -67,11 +67,7 @@
 </p>
 
 ## 🔨 Projects
-
-| Project | Description | Link |
-|---------|-------------|------|
-| YOUR_PROJECT_1 | YOUR_PROJECT_1_DESC | [View](YOUR_PROJECT_1_DEMO) |
-| YOUR_PROJECT_2 | YOUR_PROJECT_2_DESC | [View](YOUR_PROJECT_2_DEMO) |
+Nothing (:
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Marcuhhhh&style=flat-square&color=00FF41" alt="Profile views"/>
